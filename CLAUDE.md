@@ -82,5 +82,11 @@ Las páginas `va/` no se enlazan y llevan `noindex`. Ejecuta el generador despu�
 
 - Revisar sucesos de `linea-datos.js` y categorías de `grupos-datos.js`.
 - Traducir toda la web al valenciano (fase 2) y volver a enlazarla.
+- Inglés (aplazado el 3/12/2026 por pocas visitas): preparar la web para varios idiomas con diccionarios de textos,
+  selector ES · EN, detección del idioma del móvil y páginas `/en/` generadas por una Action (sirve también para el
+  valenciano completo). En inglés no aparece ¿Dónde está?. Fases: 1) i18n; 2) Cifras y Línea del tiempo; 3) Letras y
+  Grupos con listas y categorías nuevas (no se traducen). Retomar con el valenciano completo o con cientos de partidas diarias.
+- Difusión: hoja «Difusión de Piensa un rato: mensajes y envíos» en Claude con los mensajes; los medios se envían
+  cuando AdSense esté activo.
 - Posible publicación en Google Play (Trusted Web Activity; necesita cuenta de desarrollador y 12 testers 14 días).
 - Seguir la aprobación de AdSense.
